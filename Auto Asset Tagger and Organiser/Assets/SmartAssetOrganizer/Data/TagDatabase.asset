@@ -1,0 +1,297 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e799f3044054984c90da3cc865a97af, type: 3}
+  m_Name: TagDatabase
+  m_EditorClassIdentifier: CatzyFresh.SmartAssetOrganizer.Editor::CatzyFresh.SmartAssetOrganizer.TagDatabase
+  entries:
+  - assetGuid: 99c9720ab356a0642a771bea13969a05
+    tags:
+    - Scene
+    isIgnored: 0
+  - assetGuid: 65bc7dbf4170f435aa868c779acfb082
+    tags:
+    - Mobile
+    isIgnored: 0
+  - assetGuid: 5e6cbd92db86f4b18aec3ed561671858
+    tags:
+    - Mobile
+    isIgnored: 0
+  - assetGuid: d0d5da1f78f3ced4181268f039be7992
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 4c10ecaacdd047342bb22059b506a6ce
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: c279ffe48672c6147b335c13708544b8
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 6e799f3044054984c90da3cc865a97af
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: c0bb2377be362cf46b39ee7ea1e37746
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 727a75301c3d24613a3ebcec4a24c2c8
+    tags:
+    - Texture
+    - UI-Icon
+    - URP
+    isIgnored: 0
+  - assetGuid: 476cc7d7cd9874016adc216baab94a0a
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: fcf7219bab7fe46a1ad266029b2fee19
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: d0965ff268bb59249883f793ac57fd0f
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 2616420f8574e9247ad875649e1a2f2c
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 760b3f065f9c6724191aad1502057288
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 558cb76217341e64a99e27fb7834fa08
+    tags:
+    - Scene
+    isIgnored: 0
+  - assetGuid: 8794e2bf7876c4340bcfc762aa28e1bf
+    tags:
+    - Prefab
+    isIgnored: 0
+  - assetGuid: 5c554e623e86adc45932d236355be718
+    tags:
+    - Material
+    isIgnored: 0
+  - assetGuid: bc3ee1f8ea7a6b740a4b028568aed6ee
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: d0ee2f87ca20f464489fd35d91b8c420
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: bf9f3167c7189ac4aab27adbac0d627c
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 52cae6859b3f03741a44c02ee7be8419
+    tags:
+    - Prefab
+    isIgnored: 0
+  - assetGuid: 3161c378d56419a49820cae3be7da2e2
+    tags:
+    - AnimController
+    isIgnored: 0
+  - assetGuid: 9a69881280bac8f4f968c9ae49277c78
+    tags:
+    - Animation
+    isIgnored: 0
+  - assetGuid: 00b80c726c012c245957ab56d9a748f7
+    tags:
+    - Lit
+    - Shader
+    - Unlit
+    isIgnored: 0
+  - assetGuid: 4c99dcd6aeda53b47ac5eb867882a02c
+    tags:
+    - AnimController
+    - Character
+    - Script
+    isIgnored: 0
+  - assetGuid: 80f0f127ff855bc43852ab6b1bf560cc
+    tags:
+    - Audio
+    - SFX
+    isIgnored: 0
+  - assetGuid: 27f8aa759ebc2b34487b1165aeedbeb8
+    tags:
+    - Audio
+    - SFX
+    isIgnored: 0
+  - assetGuid: b1ee63f4de5ccc94391d0a8d2c967e69
+    tags:
+    - Audio
+    - SFX
+    isIgnored: 0
+  - assetGuid: 821bd68802a337f4f8eb2e66efefe5db
+    tags:
+    - Audio
+    - SFX
+    isIgnored: 0
+  - assetGuid: 09ebb058f44de4e47a2af758932498c2
+    tags:
+    - Audio
+    - SFX
+    isIgnored: 0
+  - assetGuid: 246636f4bc40bea44a570d717a4717fd
+    tags:
+    - Audio
+    - SFX
+    isIgnored: 0
+  - assetGuid: 71dd385f2c8701f4d90be8775d516093
+    tags:
+    - Model
+    - Character
+    isIgnored: 0
+  - assetGuid: f411ca9a0f18de04d93927a2e8f0502c
+    tags:
+    - Model
+    - Environment
+    isIgnored: 0
+  - assetGuid: 81ffef7a1f3e33e4cb3cb3ab56fbff6d
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: 2e2313bc1275a7a4381ac064d404f0a6
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: efa23d83312be98469425b22bc69a9ff
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: e9ac6677cd7c5534999c99cfd1cadc51
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: 1ff3a5deab594ea44be75a0d1ac701ba
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: 8f9eb29fe07e93b438d354d1e16c272b
+    tags:
+    - Prefab
+    isIgnored: 0
+  - assetGuid: 0e6700f2b5ab4ec49be42ecf3f9b6f77
+    tags:
+    - Prefab
+    isIgnored: 0
+  - assetGuid: 55fb6c8457463ba49babcdf471f790dc
+    tags:
+    - Prefab
+    isIgnored: 0
+  - assetGuid: 92592c1efb09721489be906517828db6
+    tags:
+    - Prefab
+    isIgnored: 0
+  - assetGuid: 8a61e0c0c9606814a88e4f47418cc8a9
+    tags:
+    - Animation
+    isIgnored: 0
+  - assetGuid: a23f8d0756804794a80644b074b24775
+    tags:
+    - AnimController
+    - Character
+    isIgnored: 0
+  - assetGuid: 6a6fc3d73a965904cafabefb6f194162
+    tags:
+    - Animation
+    isIgnored: 0
+  - assetGuid: d793cffff49fe6a4580d66db1be91b7b
+    tags:
+    - AnimController
+    - Script
+    isIgnored: 0
+  - assetGuid: 8f8ab1923e0cb7342862e661df946352
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: d6cb470b72e67dd428504ea81d1a512c
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: d2908cdb5ad3eb64cb8cbfe82dffa928
+    tags:
+    - Script
+    isIgnored: 0
+  - assetGuid: 4169c20607ab75443a5ec71340b54d3d
+    tags:
+    - AnimController
+    - Character
+    - Script
+    isIgnored: 0
+  - assetGuid: aa8e2241533a74847bde5b2a47835936
+    tags:
+    - Scene
+    isIgnored: 0
+  - assetGuid: c4cf47ada8fc0f04d815d75f0bea344b
+    tags:
+    - Scene
+    isIgnored: 0
+  - assetGuid: f6a785dbc50dfd342bde079e5d28c61a
+    tags:
+    - Scene
+    isIgnored: 0
+  - assetGuid: 20e4770aa5a28ef43abe83bed0e8d4bd
+    tags:
+    - Scene
+    isIgnored: 0
+  - assetGuid: 18d85b2345440471eb41fd718a2d3e29
+    tags:
+    - Prefab
+    - SFX
+    - UI
+    - UI-Button
+    isIgnored: 0
+  - assetGuid: ff996706d95b84946937525b1448b294
+    tags:
+    - Prefab
+    - UI
+    - UI-Button
+    isIgnored: 0
+  - assetGuid: 00de8ce5d92c345ed8119fc25751ca62
+    tags:
+    - Prefab
+    - SFX
+    - UI
+    - UI-Button
+    isIgnored: 0
+  - assetGuid: 6d7f808f773dac6428eb3295c3143e08
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: 39817f1e13c919a4384df1e746791be2
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: 6ae2afa0122ea524298b2a2d409ce504
+    tags:
+    - Texture
+    - UI
+    isIgnored: 0
+  - assetGuid: 467e7051c0b32354a82837ea9f1c5f47
+    tags:
+    - Material
+    isIgnored: 0
+  - assetGuid: 76641128535ae3e4580aca4b6848a280
+    tags:
+    - Material
+    isIgnored: 0

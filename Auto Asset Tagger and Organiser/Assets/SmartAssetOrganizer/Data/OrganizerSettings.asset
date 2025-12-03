@@ -1,0 +1,271 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf9f3167c7189ac4aab27adbac0d627c, type: 3}
+  m_Name: OrganizerSettings
+  m_EditorClassIdentifier: CatzyFresh.SmartAssetOrganizer.Editor::CatzyFresh.SmartAssetOrganizer.OrganizerSettings
+  rules:
+  - enabled: 1
+    ruleName: Scenes / All scenes
+    allowedKinds: 06000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Scenes
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Scripts / Editor
+    allowedKinds: 05000000
+    nameContains: editor
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Scripts/Editor
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Scripts / Editor (by path)
+    allowedKinds: 05000000
+    nameContains: 
+    pathContains: /editor/
+    requiredTag: 
+    targetFolder: Assets/Scripts/Editor
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Scripts / Runtime
+    allowedKinds: 05000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Scripts/Runtime
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Prefabs / UI
+    allowedKinds: 03000000
+    nameContains: 
+    pathContains: 
+    requiredTag: UI
+    targetFolder: Assets/Prefabs/UI
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Prefabs / Characters
+    allowedKinds: 03000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Character
+    targetFolder: Assets/Prefabs/Characters
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Prefabs / Environment
+    allowedKinds: 03000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Environment
+    targetFolder: Assets/Prefabs/Environment
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Prefabs / Common
+    allowedKinds: 03000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Prefabs/Common
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Materials / Characters
+    allowedKinds: 02000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Character
+    targetFolder: Assets/Art/Materials/Characters
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Materials / Environment
+    allowedKinds: 02000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Environment
+    targetFolder: Assets/Art/Materials/Environment
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Materials / UI
+    allowedKinds: 02000000
+    nameContains: 
+    pathContains: 
+    requiredTag: UI
+    targetFolder: Assets/Art/Materials/UI
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Materials / Common
+    allowedKinds: 02000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Art/Materials/Common
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Textures / UI Icons
+    allowedKinds: 01000000
+    nameContains: 
+    pathContains: 
+    requiredTag: UI-Icon
+    targetFolder: Assets/Art/Textures/UI/Icons
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Textures / UI Backgrounds
+    allowedKinds: 01000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Background
+    targetFolder: Assets/Art/Textures/UI/Backgrounds
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Textures / UI General
+    allowedKinds: 01000000
+    nameContains: 
+    pathContains: 
+    requiredTag: UI
+    targetFolder: Assets/Art/Textures/UI/Sprites
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Textures / Characters
+    allowedKinds: 01000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Character
+    targetFolder: Assets/Art/Textures/Characters
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Textures / Environment
+    allowedKinds: 01000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Environment
+    targetFolder: Assets/Art/Textures/Environment
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Textures / Common
+    allowedKinds: 01000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Art/Textures/Common
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Animation / Controllers (by name)
+    allowedKinds: 0a000000
+    nameContains: controller
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Animation/Controllers
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Animation / Controllers (AnimController tag)
+    allowedKinds: 0a000000
+    nameContains: 
+    pathContains: 
+    requiredTag: AnimController
+    targetFolder: Assets/Animation/Controllers
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Animation / Clips
+    allowedKinds: 0a000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Animation/Clips
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Audio / UI
+    allowedKinds: 04000000
+    nameContains: 
+    pathContains: /ui/
+    requiredTag: 
+    targetFolder: Assets/Audio/UI
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Audio / SFX
+    allowedKinds: 04000000
+    nameContains: 
+    pathContains: 
+    requiredTag: SFX
+    targetFolder: Assets/Audio/SFX
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Audio / Music
+    allowedKinds: 04000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Music
+    targetFolder: Assets/Audio/Music
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Audio / Ambience
+    allowedKinds: 04000000
+    nameContains: 
+    pathContains: 
+    requiredTag: Ambience
+    targetFolder: Assets/Audio/Ambience
+    createFolderIfMissing: 1
+  - enabled: 0
+    ruleName: Audio / Other (fallback to SFX)
+    allowedKinds: 04000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Audio/SFX
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Fonts / All fonts (Font tag)
+    allowedKinds: 
+    nameContains: 
+    pathContains: 
+    requiredTag: Font
+    targetFolder: Assets/Fonts
+    createFolderIfMissing: 1
+  - enabled: 1
+    ruleName: Shaders / All shaders
+    allowedKinds: 07000000
+    nameContains: 
+    pathContains: 
+    requiredTag: 
+    targetFolder: Assets/Shaders
+    createFolderIfMissing: 1
+  - enabled: 0
+    ruleName: Resources (opt-in)
+    allowedKinds: 
+    nameContains: 
+    pathContains: /resources/
+    requiredTag: 
+    targetFolder: Assets/Resources
+    createFolderIfMissing: 1
+  - enabled: 0
+    ruleName: StreamingAssets (opt-in)
+    allowedKinds: 
+    nameContains: 
+    pathContains: /streamingassets/
+    requiredTag: 
+    targetFolder: Assets/StreamingAssets
+    createFolderIfMissing: 1
+  - enabled: 0
+    ruleName: Plugins (opt-in)
+    allowedKinds: 
+    nameContains: 
+    pathContains: /plugins/
+    requiredTag: 
+    targetFolder: Assets/Plugins
+    createFolderIfMissing: 1
+  - enabled: 0
+    ruleName: Third-party packages (opt-in)
+    allowedKinds: 
+    nameContains: 
+    pathContains: /thirdparty/
+    requiredTag: 
+    targetFolder: Assets/ThirdParty
+    createFolderIfMissing: 1
